@@ -24,7 +24,9 @@ Die Permalinks des Blogs auf Individuelle Struktur umstellen, wobei der Platzhal
 
 Da bei diesen Permalink-Einstellungen der Titel eines Artikels automatisch zur Komponente der URL wird, muss entweder der Titel sorgfältig gewählt oder der Entwurf der dynamisch generierten URL manuell nachgebessert werden. Für Letzteres stellt WordPress einen komfortablen Editor direkt unterm Beitragstitel zur Verfügung, in dem die (bald) sprechende URL nach eigenen Wünschen vervollständigt werden kann. Dran denken: und _ sind keine Trennzeichen für Keywords innerhalb der URL.
 
-**Sinn- und wirkungsvolle Struktur der Links: `/%post_id%/%postname%`**
+**Sinn- und wirkungsvolle Struktur der Links:** ¨
+
+`/%post_id%/%postname%`
 
 ## Manuelle Justierung für mehr Effizienz
 
