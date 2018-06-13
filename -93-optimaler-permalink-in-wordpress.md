@@ -31,3 +31,5 @@ Da bei diesen Permalink-Einstellungen der Titel eines Artikels automatisch zur K
 **Geschwindigkeitseinbußen**: Bei größeren Projekten mit WordPress als CMS empfiehlt es sich die ID der Beiträge mit in die Permalinks aufzunehmen. Die eingefügte ID unterstützt das System bei der Lokalisierung der aufgerufenen Seite in der Datenbank und spiegelt sich in zügigen Auslieferungszeiten wieder. 
 
 **Google News**: Kandidiert ein Blog als Quelle für Google News, so schreibt Google eine mindestens dreistellige Zahl in der URL der ausgelieferten Artikel vor %post_id% eignet sich bestens als fortlaufende Nummer der Beiträge.
+
+`playground.ebiene.de/93/optimaler-permalink-in-wordpress`
