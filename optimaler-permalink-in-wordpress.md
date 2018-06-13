@@ -33,3 +33,5 @@ Da bei diesen Permalink-Einstellungen der Titel eines Artikels automatisch zur K
 **Google News**: Kandidiert ein Blog als Quelle für Google News, so schreibt Google eine mindestens dreistellige Zahl in der URL der ausgelieferten Artikel vor %post_id% eignet sich bestens als fortlaufende Nummer der Beiträge.
 
 `playground.ebiene.de/93/optimaler-permalink-in-wordpress`
+
+***
