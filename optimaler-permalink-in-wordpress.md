@@ -1,6 +1,6 @@
 # Optimaler Permalink in WordPress: Erkenntnisse und Empfehlungen
 
-_8. Oktober 2010_
+_8. Oktober 2010, Sergej Müller_
 
 Von Haus aus liefert WordPress nur sehr wenige Optionen für SEO (Suchmaschinenoptimierung). Doch eine der wichtigsten und stärksten Methoden gehört zum Standard: Die Rede ist von bausteinförmigen Permalinks, welche die Links der Blogseiten anhand des Titels in so genannte sprechende URLs umwandeln. Im Suchmaschinen und SEO-Blog der SISTRIX GmbH wurde nun herausgefunden, wie viele Keywords eine optimal angelegte URL maximal beinhalten darf.
 
@@ -32,6 +32,6 @@ Da bei diesen Permalink-Einstellungen der Titel eines Artikels automatisch zur K
 
 **Google News**: Kandidiert ein Blog als Quelle für Google News, so schreibt Google eine mindestens dreistellige Zahl in der URL der ausgelieferten Artikel vor %post_id% eignet sich bestens als fortlaufende Nummer der Beiträge.
 
-`playground.ebiene.de/93/optimaler-permalink-in-wordpress`
+> Quelle: playground.ebiene.de/93/optimaler-permalink-in-wordpress
 
 ***
