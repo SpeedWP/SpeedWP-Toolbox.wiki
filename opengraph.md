@@ -94,4 +94,4 @@ Das Ergebnis lässt sich wahlweise direkt in Google+ durch die Eingabe einer URL
 
 ***
 
-> Quelle: http://playground.ebiene.de/wordpress-google-plus
+> Quelle: playground.ebiene.de/wordpress-google-plus
