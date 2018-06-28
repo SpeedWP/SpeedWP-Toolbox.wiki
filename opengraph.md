@@ -88,7 +88,7 @@ add_action(
 Die Ausgabe erfolgt ausschließlich auf Seiten mit Artikelbildern. Auf restlichen Seiten im Blog (Startseite, Archiv, etc.) gibt das Modul ein Standard-Thumbnail aus, welches im Modul-Schnipsel als Pfad angepasst werden sollte.
 Aufruf der WordPress-Funktion wp_head() muss in header.php stattfinden.
 
-Testing
+**Testing**
 
 Das Ergebnis lässt sich wahlweise direkt in Google+ durch die Eingabe einer URL (ohne abzusenden) testen. Oder mithilfe des [Google Snippet Tools](https://search.google.com/structured-data/testing-tool/u/0/).
 
