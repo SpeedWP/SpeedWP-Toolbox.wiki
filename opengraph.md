@@ -10,7 +10,7 @@ Die Google-Suche wird sozialer. Google+ wird dabei intensiver als Quelle für pe
 
 Beim Eintragen einer Webadresse in das dafür vorgesehene Feld (alternativ bei direkter Eingabe im Mitteilungstext) sendet Google+ unverzüglich eine Anfrage an die hinterlassene Webseite. Dabei versucht Google Metainformationen für das +Snippet zu extrahieren. Dazu gehören: Ein Titel, eine Kurzbeschreibung und ein Vorschaubild.
 
-Damit notwendige Daten schnell und zuverlässig erkannt und als Snippet verfügbar sind, empfiehlt Google eine Auszeichnung der einzelnen Werte direkt im Quelltext der Webseiten. Hierfür stehen zwei Möglichkeiten parat:
+Damit notwendige Daten schnell und zuverlässig erkannt und als Snippet verfügbar sind, empfiehlt Google eine Auszeichnung der einzelnen Werte [direkt](https://schema.org/Article) im Quelltext der Webseiten. Hierfür stehen zwei Möglichkeiten parat:
 
 * Im `<head>` einer Blogseite als Metatag. Betroffen ist das WordPress-Template header.php
 * Im `<body>` bzw. direkt bei der Ausgabe des Artikelinhalts im WordPress-Loop. Betroffen ist single.php
@@ -27,7 +27,7 @@ Für eine vollendete Optik eines gelungenen Google+ Snippet fehlt eine Bildvorsc
 
 Für Vorschaubilder im Snippet benötigt Google+ ausschliesslich Bilder mit einer Mindesthöhe von 120 Pixel. Ist das festgelegte Artikelbild kleiner, wird es nicht verwendet und Google+ sucht sich eine passendere Grafik innerhalb der Webseite raus. Ist das Bild dagegen zu groß, skaliert Google automatisch auf die vorgegebene Höhe.
 
-Wer Theme-interne Templates nicht anfassen mag oder kann, nutzt einfach das nachfolgende Toolbox-Modul, welches Artikelbilder im Open Graph Protocol als Metatag og:image ausgibt und Google+ (bei richtigen html-Attributen auch für Facebook) somit ein brauchbares Vorschaubild zur Verfügung stellt. Bitte Hinweise am Seitenende beachten.
+Wer Theme-interne Templates nicht anfassen mag oder kann, nutzt einfach das nachfolgende Toolbox-Modul, welches Artikelbilder im [Open Graph Protocol](http://ogp.me/) als Metatag og:image ausgibt und Google+ (bei richtigen html-Attributen auch für Facebook) somit ein brauchbares Vorschaubild zur Verfügung stellt. Bitte Hinweise am Seitenende beachten.
 
 ## Toolbox-Modul für Artikelbilder als Metatag
 
