@@ -1,6 +1,6 @@
 # WordPress-Artikel für Google+ und Facebook aufbereiten (Open Graph)
 
-_8. Oktober 2010, Sergej Müller_
+_31. Januar 2013, Sergej Müller_
 
 Google+ und Facebook-Snippets bestehen aus Titel, Beschreibung und Bild. Mit wenig Code können diese Daten in WordPress aufbereitet werden.
 
@@ -94,4 +94,4 @@ Das Ergebnis lässt sich wahlweise direkt in Google+ durch die Eingabe einer URL
 
 ***
 
-> Quelle: playground.ebiene.de/93/optimaler-permalink-in-wordpress
+> Quelle: http://playground.ebiene.de/wordpress-google-plus
